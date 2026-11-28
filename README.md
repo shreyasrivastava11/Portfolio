@@ -1,33 +1,57 @@
-# Portfolio - Shreya Srivastava
+# Shreya Srivastava | Portfolio
 
-Static single-page portfolio (HTML + CSS, no build step).
+Personal portfolio of **Shreya Srivastava**, a Java Full-Stack Developer who works with Spring Boot, React.js, REST APIs and test automation (Selenium, TestNG, Cucumber).
+
+<!-- After deploying, add your live link here, for example: **Live site:** https://your-portfolio.vercel.app -->
+
+## What is on the site
+
+- **Projects:** PrepSphere (mock interview platform) and LinguaAI (multilingual AI chatbot), each with live and code links and a short case study
+- **Experience:** Programmer Analyst at Cognizant, with the key numbers from my work
+- **Skills:** languages, backend, frontend, databases, testing and automation, tools and cloud
+- **Education and achievements**
+- **Resume:** downloadable PDF
+
+## Features
+
+- Light and dark theme, saved in the browser
+- Animated hero with a request flow from React to Spring Boot to PostgreSQL
+- Scroll reveals, count-up numbers and expandable case studies
+- Responsive layout for phones, tablets and desktops
+- Keyboard focus styles and support for the reduced motion setting
+
+## Built with
+
+- HTML, CSS and vanilla JavaScript (no framework, no build step)
+- Google Fonts: Bricolage Grotesque and Figtree
+- Hosted on Vercel
+
+## Project structure
+
+```
+portfolio/
+├── index.html                      # the whole site (markup, styles, script)
+├── Shreya_Srivastava_Resume.pdf    # resume download
+├── assets/                         # project screenshots
+└── README.md
+```
 
 ## Run locally
-Open `index.html` in a browser.
 
-## Push to GitHub
-1. On github.com click New repository, name it `portfolio`, keep it Public, do not add a README.
-2. In this folder run:
-   git init
-   git add .
-   git commit -m "Initial portfolio"
-   git branch -M main
-   git remote add origin https://github.com/shreyasrivastava11/portfolio.git
-   git push -u origin main
+1. Clone the repository
+   ```
+   git clone https://github.com/shreyasrivastava11/portfolio.git
+   cd portfolio
+   ```
+2. Open `index.html` in a browser, or serve the folder with the Live Server extension in VS Code.
 
-## Deploy on Vercel (free)
-1. Go to vercel.com, then Add New, then Project, and import the `portfolio` repo.
-2. Framework Preset: Other. Leave build settings empty. Click Deploy.
-3. Every `git push` updates the site automatically.
+## Related projects
 
-## Deploy on GitHub Pages (alternative)
-Repo Settings, Pages, Source: Deploy from a branch, Branch: main, folder: / (root).
+- [PrepSphere](https://github.com/shreyasrivastava11/PrepSphere): React, Spring Boot and PostgreSQL
+- [LinguaAI](https://github.com/shreyasrivastava11/lingua-ai): React, Spring Boot and the Gemini API
 
-## Edit content
-All text is inside `index.html`. Replace `Shreya_Srivastava_Resume.pdf` whenever your resume changes.
-Do not add client code or screenshots from your employer.
+## Contact
 
-## Add screenshots and demo (makes the biggest difference)
-- Save screenshots as `assets/prepsphere.png` and `assets/lingua.png`. They appear automatically; until then they stay hidden.
-- Open `index.html` and edit the `CONFIG` line near the bottom: add your demo video link (YouTube unlisted or Loom) and a demo login for PrepSphere.
-- Use a separate demo account with a throwaway password. Never put your real password on a public site.
+- Email: shreyasrivastava2dec@gmail.com
+- LinkedIn: [linkedin.com/in/shreyasrivastava11](https://linkedin.com/in/shreyasrivastava11)
+- GitHub: [github.com/shreyasrivastava11](https://github.com/shreyasrivastava11)
