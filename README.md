@@ -2,7 +2,7 @@
 
 Personal portfolio of **Shreya Srivastava**, a Java Full-Stack Developer who works with Spring Boot, React.js, REST APIs and test automation (Selenium, TestNG, Cucumber).
 
-<!-- After deploying, add your live link here, for example: **Live site:** https://your-portfolio.vercel.app -->
+**Live site:** https://portfolio-e6yy.vercel.app/
 
 ## What is on the site
 
