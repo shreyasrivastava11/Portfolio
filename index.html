@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shreya Srivastava | Java Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Shreya Srivastava, Java Full-Stack Developer skilled in Spring Boot, React.js, REST APIs and test automation.">
+<meta property="og:title" content="Shreya Srivastava | Java Full-Stack Developer">
+<meta property="og:description" content="Spring Boot, React.js, REST APIs and test automation. See my projects, experience and resume.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%235B3DF5'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+:root{--bg:#FBFAFF;--surface:#fff;--ink:#1D1B3A;--muted:#5C5A7E;--line:#E4E1F5;--violet:#5B3DF5;--onviolet:#fff;--sun:#FFD84D;--ok:#12A66B;--panel:#5B3DF5;--chip:#F0EDFF;
+--head:"Bricolage Grotesque",system-ui,sans-serif;--body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif}
+[data-theme=dark]{--bg:#14122B;--surface:#1E1B3D;--ink:#F1EEFF;--muted:#A9A5CF;--line:#322E5E;--violet:#9A87FF;--onviolet:#14122B;--panel:#1B1840;--chip:#2A2659}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.65;transition:background .3s,color .3s}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--violet);z-index:20}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:60px;gap:14px}
+.logo{font-family:var(--head);font-weight:800;font-size:19px;text-decoration:none}
+.logo i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--sun);margin-left:3px}
+nav ul{display:flex;gap:22px;list-style:none;font-weight:500;font-size:15px}
+nav ul a{text-decoration:none;color:var(--muted);transition:color .2s}nav ul a:hover{color:var(--violet)}
+.tbtn{background:var(--chip);border:0;color:var(--ink);border-radius:999px;padding:7px 14px;cursor:pointer;font:600 13px var(--body);transition:transform .2s}
+.tbtn:hover{transform:scale(1.06)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;padding-top:72px;padding-bottom:80px}
+.pill{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600;background:var(--chip);padding:6px 14px;border-radius:999px}
+.pill:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ok);animation:pulse 1.8s infinite}
+h1{font-family:var(--head);font-weight:800;font-size:clamp(42px,7vw,78px);line-height:1.02;letter-spacing:-.025em;margin:20px 0 16px}
+h1 mark{background:var(--sun);color:#1D1B3A;padding:0 .12em;border-radius:.12em}
+.lead{font-size:clamp(17px,2.2vw,21px);color:var(--muted);max-width:34ch}
+.typed{margin-top:14px;font-weight:600;font-size:17px;min-height:1.8em}
+.typed b{color:var(--violet)}.caret{display:inline-block;width:2px;height:1.05em;background:var(--violet);margin-left:2px;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;padding:12px 22px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid var(--ink);transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:4px 4px 0 var(--ink)}
+.btn.main{background:var(--violet);border-color:var(--violet);color:var(--onviolet)}
+.btn.main:hover{box-shadow:4px 4px 0 var(--sun)}
+.flow{background:var(--surface);border:2px solid var(--ink);border-radius:18px;padding:22px;box-shadow:8px 8px 0 var(--violet)}
+.flow h2{font-family:var(--head);font-size:16px;margin-bottom:18px}
+.nodes{position:relative;display:flex;justify-content:space-between;margin:6px 6px 30px}
+.nodes:before{content:"";position:absolute;left:30px;right:30px;top:50%;border-top:2px dashed var(--line)}
+.node{position:relative;z-index:1;background:var(--chip);border:2px solid var(--ink);border-radius:12px;padding:8px 10px;font:600 12px var(--body);text-align:center}
+.dot{position:absolute;top:calc(50% - 6px);left:70px;width:12px;height:12px;border-radius:50%;background:var(--sun);border:2px solid var(--ink);z-index:2;animation:travel 4s ease-in-out infinite}
+.n1{animation:hit 4s infinite}.n2{animation:hit2 4s infinite}.n3{animation:hit3 4s infinite}
+.log{list-style:none;font:500 13px ui-monospace,Menlo,Consolas,monospace;display:grid;gap:8px}
+.log li{opacity:0;display:flex;gap:8px}.log li:before{content:"✓";color:var(--ok);font-weight:800}
+.log li:nth-child(1){animation:a1 8s infinite}.log li:nth-child(2){animation:a2 8s infinite}.log li:nth-child(3){animation:a3 8s infinite}
+section{padding:72px 0}
+h2.t{font-family:var(--head);font-weight:800;font-size:clamp(30px,4.5vw,44px);letter-spacing:-.02em;line-height:1.1;margin-bottom:10px}
+.sub{color:var(--muted);max-width:52ch;margin-bottom:34px}
+.panel{background:var(--panel);color:#fff}.panel .sub{color:#DAD3FF}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:26px}
+.card{background:var(--surface);color:var(--ink);border-radius:18px;padding:24px;border:2px solid var(--ink);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:8px 8px 0 var(--sun)}
+.card h3{font-family:var(--head);font-size:24px;line-height:1.2}
+.card .k{color:var(--violet);font-weight:600;font-size:15px;margin:2px 0 12px}
+.card ul{margin-left:18px;color:var(--muted)}.card li{margin-bottom:6px}
+.shot{margin:-4px -4px 16px}.shot img{width:100%;display:block;border-radius:12px;border:2px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--chip);transition:transform .2s,background .2s,color .2s;cursor:default}
+.chip:hover{transform:translateY(-3px) rotate(-2deg);background:var(--violet);color:var(--onviolet)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.links a{font-weight:600;font-size:14px;padding:7px 16px;border-radius:10px;border:2px solid var(--ink);text-decoration:none;transition:background .2s,color .2s}
+.links a:first-child{background:var(--ink);color:var(--bg)}.links a:hover{background:var(--sun);color:#1D1B3A;border-color:#1D1B3A}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+.demo{margin-top:12px;font-size:13px;padding:8px 12px;border:2px dashed var(--line);border-radius:10px;color:var(--muted)}.demo b{color:var(--ink)}
+.cs-btn{margin-top:14px;background:none;border:0;color:var(--violet);font:600 14px var(--body);cursor:pointer;padding:0}
+.cs-btn:after{content:"+";display:inline-block;margin-left:8px;transition:transform .3s}.cs-btn[aria-expanded=true]:after{transform:rotate(45deg)}
+.cs{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease}.cs.open{grid-template-rows:1fr}
+.cs-in{overflow:hidden}.cs dl{padding-top:10px;font-size:14px;color:var(--muted)}.cs dt{color:var(--ink);font-weight:600;margin-top:10px}.cs dd{margin:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;margin:26px 0 8px}
+.stat{background:var(--chip);border-radius:14px;padding:14px 16px}.stat b{display:block;font-family:var(--head);font-weight:800;font-size:34px;line-height:1.1;color:var(--violet)}.stat span{font-size:14px;color:var(--muted)}
+.row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px}.date{color:var(--muted);font-size:14px;font-weight:500}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}
+.skills h3{font-family:var(--head);font-size:17px;margin-bottom:2px}
+.contact a.big{display:inline-block;font-family:var(--head);font-weight:800;font-size:clamp(20px,4vw,38px);text-decoration:none;border-bottom:4px solid var(--sun);transition:border-color .2s,color .2s;word-break:break-all}
+.contact a.big:hover{color:var(--violet);border-color:var(--violet)}
+footer{padding:30px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+.rv{opacity:1}.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.js .rv.in{opacity:1;transform:none}
+.js .hero .up{opacity:0;transform:translateY(24px);animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
+.hero .up:nth-child(1){animation-delay:.05s}.hero .up:nth-child(2){animation-delay:.18s}.hero .up:nth-child(3){animation-delay:.3s}.hero .up:nth-child(4){animation-delay:.42s}.hero .up:nth-child(5){animation-delay:.54s}
+@keyframes up{to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:0}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(18,166,107,.5)}100%{box-shadow:0 0 0 10px rgba(18,166,107,0)}}
+@keyframes travel{0%{left:70px}100%{left:calc(100% - 112px)}}
+@keyframes hit{0%,12%{background:var(--sun)}20%,100%{background:var(--chip)}}
+@keyframes hit2{0%,42%{background:var(--chip)}50%,62%{background:var(--sun)}70%,100%{background:var(--chip)}}
+@keyframes hit3{0%,82%{background:var(--chip)}90%,100%{background:var(--sun)}}
+@keyframes a1{0%,5%{opacity:0}12%,88%{opacity:1}96%,100%{opacity:0}}
+@keyframes a2{0%,28%{opacity:0}35%,88%{opacity:1}96%,100%{opacity:0}}
+@keyframes a3{0%,52%{opacity:0}60%,88%{opacity:1}96%,100%{opacity:0}}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:44px;padding-bottom:56px}section{padding:56px 0}}
+@media(max-width:640px){nav ul{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.js .rv,.js .hero .up{opacity:1;transform:none}.log li{opacity:1}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top">Shreya<i></i></a>
+<ul><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
+<button class="tbtn" id="theme" aria-label="Switch theme">Dark</button>
+</nav></div></header>
+
+<main id="top">
+<div class="wrap hero">
+<div>
+<span class="pill up">Open to software development roles</span>
+<h1 class="up">Hi, I'm <mark>Shreya</mark>.</h1>
+<p class="lead up">I build Java back ends, React front ends and the tests that keep them honest.</p>
+<p class="typed up">I work with <b id="ty"></b><span class="caret"></span></p>
+<div class="btns up">
+<a class="btn main" href="Shreya_Srivastava_Resume.pdf" download>Download resume</a>
+<a class="btn" href="https://github.com/shreyasrivastava11" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://linkedin.com/in/shreyasrivastava11" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</div>
+<div class="flow up" aria-hidden="true">
+<h2>One request, end to end</h2>
+<div class="nodes"><span class="node n1">React</span><span class="node n2">Spring Boot</span><span class="node n3">PostgreSQL</span><span class="dot"></span></div>
+<ul class="log"><li>POST /api/login returned 200</li><li>GET /api/questions returned 200</li><li>Selenium suite: all scenarios passed</li></ul>
+</div>
+</div>
+
+<section class="panel" id="projects"><div class="wrap">
+<h2 class="t rv">Projects</h2>
+<p class="sub rv">Two full-stack apps I built, deployed and keep running myself.</p>
+<div class="grid">
+<article class="card rv"><figure class="shot"><img src="assets/prepsphere.png" alt="PrepSphere screenshot" loading="lazy" onerror="this.parentElement.remove()"></figure>
+<h3>PrepSphere</h3><p class="k">Full-stack mock interview platform</p>
+<ul><li>Timed mock interviews, technical practice and a performance dashboard</li>
+<li>10 Spring Boot REST APIs with PostgreSQL for authentication, data persistence and progress tracking</li>
+<li>100+ questions across 10–15 technical domains, organized in modular question banks</li></ul>
+<div class="chips"><span class="chip">React.js</span><span class="chip">Spring Boot</span><span class="chip">PostgreSQL</span><span class="chip">JWT</span></div>
+<div class="links" id="ps-links"><a href="https://prepsphere-frontend-25z1.onrender.com" target="_blank" rel="noopener">Live</a><a href="https://github.com/shreyasrivastava11/PrepSphere" target="_blank" rel="noopener">Code</a></div>
+<div id="ps-demo"></div>
+<p class="note">Free hosting: the first request can take 1–2 minutes while the server wakes up.</p>
+<button class="cs-btn" aria-expanded="false">Read the case study</button>
+<div class="cs"><div class="cs-in"><dl>
+<dt>Problem</dt><dd>Interview practice is scattered across many sites, with no single place for timed mocks and progress tracking.</dd>
+<dt>Architecture</dt><dd>React.js frontend, Spring Boot REST API with JWT authentication, PostgreSQL database. Backend on Render, database on Neon.</dd>
+<dt>What I owned</dt><dd>Everything: UI, 10 REST APIs, database schema, authentication, question banks and deployment.</dd>
+<dt>What I learned</dt><dd>When my free database expired, the backend could not start. I moved to a new Neon database, replaced hardcoded values with environment variables and removed secrets from the code.</dd>
+</dl></div></div></article>
+
+<article class="card rv"><figure class="shot"><img src="assets/lingua.png" alt="LinguaAI screenshot" loading="lazy" onerror="this.parentElement.remove()"></figure>
+<h3>LinguaAI</h3><p class="k">Multilingual AI chatbot</p>
+<ul><li>Gemini API integrated with a React.js chat interface supporting 10–12 languages</li>
+<li>2 Spring Boot REST endpoints that route prompt requests between frontend and backend</li>
+<li>Loading states, message rendering and a language selector that changes the chat language</li></ul>
+<div class="chips"><span class="chip">React.js</span><span class="chip">Spring Boot</span><span class="chip">Gemini API</span><span class="chip">Docker</span></div>
+<div class="links" id="lg-links"><a href="https://lingua-ai-tau-three.vercel.app" target="_blank" rel="noopener">Live</a><a href="https://github.com/shreyasrivastava11/lingua-ai" target="_blank" rel="noopener">Code</a></div>
+<p class="note">Free hosting: the first reply can take a few minutes while the server wakes up.</p>
+<button class="cs-btn" aria-expanded="false">Read the case study</button>
+<div class="cs"><div class="cs-in"><dl>
+<dt>Problem</dt><dd>Most chatbots answer in one language by default. I wanted users to lock the chat to a language or let it follow what they type.</dd>
+<dt>Architecture</dt><dd>React.js chat interface, Spring Boot REST endpoints, Gemini API. Frontend on Vercel, backend in Docker on Render.</dd>
+<dt>What I owned</dt><dd>Everything: chat UI, language selector, endpoints, prompt handling and deployment.</dd>
+<dt>What I learned</dt><dd>Connecting Vercel and Render taught me how environment variables, CORS and free-tier cold starts affect a deployed app.</dd>
+</dl></div></div></article>
+</div></div></section>
+
+<section id="experience"><div class="wrap">
+<h2 class="t rv">Experience</h2>
+<article class="card rv" style="max-width:none">
+<div class="row"><h3>Programmer Analyst, Cognizant</h3><span class="date">Aug 2025 to present</span></div>
+<p class="k">Yum! Brands (Taco Bell) food-ordering application</p>
+<div class="stats">
+<div class="stat"><b data-count="5">0</b><span>production releases validated</span></div>
+<div class="stat"><b data-count="30">0</b><span>test scenarios automated</span></div>
+<div class="stat"><b data-count="50" data-suffix="+">0</b><span>defects analyzed</span></div>
+<div class="stat"><b data-count="28">0</b><span>two-week sprints completed</span></div>
+</div>
+<ul style="margin-top:14px"><li>Worked across the SDLC in a team of 10 engineers</li>
+<li>Automated test scenarios in Java with Selenium, TestNG and Cucumber, using OOP and reusable components, cutting manual testing effort by 30%</li>
+<li>Traced root causes of defects across functional workflows and communicated findings to developers</li>
+<li>Took part in requirement analysis, sprint planning and release validation</li></ul>
+</article></div></section>
+
+<section id="skills" style="padding-top:20px"><div class="wrap">
+<h2 class="t rv">Skills</h2>
+<p class="sub rv">What I use day to day, and what I learned while building my projects.</p>
+<div class="skills rv">
+<div><h3>Languages</h3><div class="chips"><span class="chip">Java</span><span class="chip">JavaScript</span><span class="chip">Python</span><span class="chip">SQL</span></div></div>
+<div><h3>Backend</h3><div class="chips"><span class="chip">Spring Boot</span><span class="chip">Spring MVC</span><span class="chip">REST APIs</span></div></div>
+<div><h3>Frontend</h3><div class="chips"><span class="chip">React.js</span><span class="chip">HTML5</span><span class="chip">CSS3</span></div></div>
+<div><h3>Databases</h3><div class="chips"><span class="chip">PostgreSQL</span><span class="chip">MySQL</span></div></div>
+<div><h3>Testing and automation</h3><div class="chips"><span class="chip">Selenium</span><span class="chip">TestNG</span><span class="chip">Cucumber</span><span class="chip">Postman</span></div></div>
+<div><h3>Tools and cloud</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Maven</span><span class="chip">Docker</span><span class="chip">Render</span><span class="chip">Vercel</span></div></div>
+<div><h3>Generative AI</h3><div class="chips"><span class="chip">Gemini API</span><span class="chip">LLM APIs</span><span class="chip">Prompt engineering</span></div></div>
+<div><h3>Fundamentals</h3><div class="chips"><span class="chip">DSA</span><span class="chip">OOP</span><span class="chip">DBMS</span><span class="chip">Operating systems</span><span class="chip">Networks</span></div></div>
+</div>
+<div class="card rv" style="margin-top:36px">
+<div class="row"><h3>B.Tech, Computer Science &amp; Engineering (AI)</h3><span class="date">Nov 2022 to Jul 2025</span></div>
+<p class="k">Pranveer Singh Institute of Technology, Kanpur, GPA 8.3</p>
+<ul><li>Solved 300+ DSA problems on LeetCode and earned the 100-Day and 50-Day Coding Badges</li>
+<li>Earned a 5-Star Badge on HackerRank</li>
+<li>Certified: Developing Front-End with React (IBM), Python (HackerRank), Programming in C (NPTEL)</li></ul>
+</div></div></section>
+
+<section id="contact" class="contact" style="padding-top:20px"><div class="wrap">
+<h2 class="t rv">Let's talk</h2>
+<p class="sub rv">I'm looking for a software development role. The fastest way to reach me is email.</p>
+<a class="big rv" href="mailto:shreyasrivastava2dec@gmail.com">shreyasrivastava2dec@gmail.com</a>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="y"></span> Shreya Srivastava</div></footer>
+
+<script>
+// Fill these in when ready. Empty values are not shown. Use a throwaway demo account, never your real password.
+const CONFIG={prepsphere:{demo:"",demoUser:"",demoPass:""},lingua:{demo:""}};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+// demo links
+function addDemo(id,url){if(!url)return;const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";a.textContent="Watch demo";$("#"+id).appendChild(a)}
+addDemo("ps-links",CONFIG.prepsphere.demo);addDemo("lg-links",CONFIG.lingua.demo);
+if(CONFIG.prepsphere.demoUser&&CONFIG.prepsphere.demoPass){const d=document.createElement("div");d.className="demo";d.append("Demo login: ");
+const u=document.createElement("b");u.textContent=CONFIG.prepsphere.demoUser;const p=document.createElement("b");p.textContent=CONFIG.prepsphere.demoPass;d.append(u," / ",p);$("#ps-demo").appendChild(d)}
+$("#y").textContent=new Date().getFullYear();
+// theme
+const root=document.documentElement,tb=$("#theme");
+function setTheme(t){root.setAttribute("data-theme",t);tb.textContent=t==="dark"?"Light":"Dark";try{localStorage.setItem("theme",t)}catch(e){}}
+let saved=null;try{saved=localStorage.getItem("theme")}catch(e){}
+setTheme(saved||"light");tb.onclick=()=>setTheme(root.getAttribute("data-theme")==="dark"?"light":"dark");
+// typing line
+const words=["Spring Boot REST APIs","React.js interfaces","Selenium, TestNG and Cucumber suites","Gemini API integrations"],ty=$("#ty");
+if(reduce){ty.textContent=words[0]}else{let w=0,c=0,del=false;(function tick(){const cur=words[w];c+=del?-1:1;ty.textContent=cur.slice(0,c);
+let d=del?35:70;if(!del&&c===cur.length){del=true;d=1400}else if(del&&c===0){del=false;w=(w+1)%words.length;d=300}setTimeout(tick,d)})()}
+// reveal + count up
+function count(el){const n=+el.dataset.count,s=el.dataset.suffix||"";if(reduce){el.textContent=n+s;return}
+const t0=performance.now();(function f(t){const p=Math.min((t-t0)/1100,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(f)})(t0)}
+const io="IntersectionObserver"in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll("[data-count]").forEach(count);io.unobserve(e.target)}}),{threshold:.15}):null;
+$$(".rv").forEach(e=>io?io.observe(e):(e.classList.add("in"),e.querySelectorAll("[data-count]").forEach(count)));
+// case studies
+$$(".cs-btn").forEach(b=>b.onclick=()=>{const o=b.nextElementSibling.classList.toggle("open");b.setAttribute("aria-expanded",o);b.textContent=o?"Hide the case study":"Read the case study"});
+// scroll bar
+addEventListener("scroll",()=>{const h=document.documentElement;$("#bar").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+</script>
+</body>
+</html>
